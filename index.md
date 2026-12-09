@@ -11,7 +11,7 @@ permalink: /
 
 This lab demonstrates how trusting forwarded request metadata can allow a reset email to contain a link to an unintended host. The victim in the scenario is **Carlos**, who follows links sent to him.
 
-> **Scope:** This write-up describes the authorized PortSwigger Web Security Academy lab. The supplied screenshots show the reset request and the solved confirmation. The session cookie is redacted; the `X-Forwarded-Host` header and its lab exploit-server value are intentionally visible.
+> **Scope:** This write-up describes the authorized PortSwigger Web Security Academy lab. The supplied screenshots show the reset request and the solved confirmation. Cookie values are obscured; the `X-Forwarded-Host` header and its lab exploit-server value are intentionally visible.
 
 ## Lab objective
 
@@ -37,7 +37,7 @@ The reset token itself is deliberately not included in the screenshots or this w
 
 ### Burp request for **Carlos**
 
-The crop is taken at the source screenshot's native resolution. The red outline highlights the `carlos` username, and the complete `X-Forwarded-Host` header remains visible. Session-cookie values are redacted.
+The crop is taken at the source screenshot's native resolution. The red outline highlights the `carlos` username, and the complete `X-Forwarded-Host` header remains visible. Cookie values are obscured without adding labels over the request.
 
 [![Burp request showing the reset request for Carlos, with the X-Forwarded-Host header visible and Carlos highlighted]({{ '/assets/burp-request.png' | relative_url }})]({{ '/assets/burp-request.png' | relative_url }})
 
