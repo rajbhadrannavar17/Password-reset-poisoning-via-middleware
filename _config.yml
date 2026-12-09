@@ -1,0 +1,6 @@
+title: "PortSwigger Lab Notes"
+description: "A focused walkthrough of PortSwigger's password reset poisoning via middleware lab, with redacted Burp evidence and defensive guidance."
+url: "https://rajbhadrannavar17.github.io"
+baseurl: "/Password-reset-poisoning-via-middleware"
+markdown: kramdown
+permalink: pretty
